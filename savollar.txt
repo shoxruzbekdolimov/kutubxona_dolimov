@@ -1,0 +1,126 @@
+================================================================
+  IT SHAHARCHA  —  Django darslari  —  64-dars
+  UY VAZIFASI: NAZARIY SAVOLLAR
+  (Templates va render())
+================================================================
+
+Talaba F.I.O: Dolimov SHoxruzbek_______________________________
+Guruh:        __2605_____________________________
+Sana:         ____3.05.26___________________________
+
+
+KO'RSATMA:
+Quyidagi savollarga shu faylda javob bering. Har bir savolning
+ostidagi "JAVOB:" qatoriga o'z so'zlaringiz bilan, qisqa (2-3
+jumla) yozing. Internetdan ko'chirib olmang.
+
+
+----------------------------------------------------------------
+SAVOL 1.
+Template (shablon) nima va Django'da u nima uchun kerak?
+O'z so'zlaringiz bilan tushuntiring.
+
+JAVOB:
+Template (shablon) — veb-sahifaning ko‘rinishini yaratadigan HTML fayl.
+
+Django'da u foydalanuvchiga ma'lumotlarni chiroyli ko‘rinishda chiqarish va Python kodi bilan sahifa dizaynini alohida saqlash uchun kerak.________________________________________________________________
+________________________________________________________________
+________________________________________________________________
+
+
+----------------------------------------------------------------
+SAVOL 2.
+render() funksiyasi nima qiladi? U qanday 3 ta ishni bajaradi?
+
+JAVOB:
+_render() funksiyasi Django'da template'ni foydalanuvchiga ko‘rsatish uchun ishlatiladi.
+
+U 3 ta ishni bajaradi:
+
+So‘ralgan template faylini topadi.
+Template'ga ma'lumotlarni uzatadi.
+Tayyor HTML sahifani foydalanuvchiga qaytaradi._______________________________________________________________
+________________________________________________________________
+________________________________________________________________
+
+
+----------------------------------------------------------------
+SAVOL 3.
+Context nima? View'dan template'ga ma'lumot qanday uzatiladi?
+
+JAVOB:
+Context — viewdan templatega yuboriladigan ma'lumotlar lug‘ati (dict).
+
+Ma'lumot render() ning 3-argumenti orqali uzatiladi:
+
+return render(request, 'home.html', {'name': 'Ali'})________________________________________________________________
+________________________________________________________________
+________________________________________________________________
+
+
+----------------------------------------------------------------
+SAVOL 4.
+{{ }} va {% %} o'rtasidagi farq nima? Har biriga misol keltiring.
+
+JAVOB:
+_Context — viewdan templatega yuboriladigan ma'lumot (dict). U render() funksiyasining 3-argumenti orqali uzatiladi._______________________________________________________________
+_ma'lumot (dict). U render() funksiyasining 3-argumenti orqali uzatiladi.____________________________________________________________________________________________________________________________
+________________________________________________________________
+
+
+----------------------------------------------------------------
+SAVOL 5.
+ima uchun template fayllarni books/templates/books/ ko'rinishida
+(ikki marta app nomi bilan) joylashtiramiz?
+
+JAVOB:
+_books/templates/books/ ko‘rinishida saqlaymiz, template nomlari aralashib ketmasligi va Django qaysi template qaysi ilovaga tegishli ekanini bilishi uchun._______________________________________________________________
+_ketmasligi va Django qaysi template qaysi ilovaga tegishli ekanini bilishi uchun._______________________________________________________________
+________________________________________________________________
+
+
+----------------------------------------------------------------
+SAVOL 6.
+{% extends %} va {% include %} o'rtasidagi farq nima?
+Har biri qachon ishlatiladi?
+
+JAVOB:
+_{% extends %} — asosiy template'dan meros olish uchun ishlatiladi.
+{% include %} — boshqa template'ni ichiga qo‘shish uchun ishlatiladi.
+
+extends — umumiy dizayn uchun, include — takrorlanadigan qismlar (header, footer) uchun ishlatiladi._______________________________________________________________
+_umumiy dizayn uchun, include — takrorlanadigan qismlar (header, footer) uchun ishlatiladi.________________________________________________________________
+________________________________________________________________
+
+
+----------------------------------------------------------------
+SAVOL 7.
+Quyidagi kod template'da nima qaytaradi va nima uchun?
+
+    {{ kitob.muallif.ism_familiya }}
+
+JAVOB:
+_{{ kitob.muallif.ism_familiya }} — kitobning muallifi ism-familiyasini chiqaradi.
+
+Sababi: kitob obyektidan muallifga, muallifdan esa ism_familiya maydoniga murojaat qilinmoqda._______________________________________________________________
+____________________________________________N____________________
+________________________________________________________________
+
+
+----------------------------------------------------------------
+SAVOL 8.
+Filter nima? Quyidagi filtrlar nima qiladi:
+  |upper, |length, |default, |date
+
+JAVOB:
+— template'dagi ma'lumotni o‘zgartirish yoki formatlash uchun ishlatiladi.
+
+|upper — matnni katta harflarga o‘tkazadi.
+|length — uzunligini (elementlar sonini) qaytaradi.
+|default — qiymat bo‘lmasa, standart qiymatni chiqaradi.
+|date — sanani kerakli formatda chiqaradi.
+
+
+================================================================
+                         ✓ TUGADI
+================================================================
